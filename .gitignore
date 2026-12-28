@@ -1,0 +1,8 @@
+target/
+/server/bin/
+.env
+.env.*
+*.log
+.claude/
+# Audio files never belong in the repository
+/media/
