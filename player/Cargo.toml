@@ -1,0 +1,10 @@
+[package]
+name = "onda"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Lightweight music player for the terminal"
+publish = false
+
+[dependencies]
+ratatui = "0.30.2"
